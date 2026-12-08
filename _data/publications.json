@@ -1,0 +1,142 @@
+[
+  {
+    "venue": "ICML",
+    "title": "On the Spectral Unreachability of Brain Graph Learning",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhuo26d/zhuo26d.pdf",
+    "authors": "<strong>Jiaming Zhuo</strong>, Shuai Zhai, Ziyi Ma, Kun Fu, Chuan Wang, Di Jin, Zhen Wang, Xiaochun Cao, Huazhu Fu, Liang Yang<sup>*</sup>",
+    "year": 2026,
+    "distinction": "",
+    "logo": "ICML.svg",
+    "role": "first"
+  },
+  {
+    "venue": "ICML",
+    "title": "Rethinking Graph Transformers as Graph Signal Denoisers: The Role of Block-Diagonal Priors",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhuo26a/zhuo26a.pdf",
+    "authors": "<strong>Jiaming Zhuo</strong>, Ziyi Ma, Kun Fu, Di Jin, Chuan Wang, Zhen Wang, Xiaochun Cao, Huazhu Fu, Liang Yang<sup>*</sup>",
+    "year": 2026,
+    "distinction": "",
+    "logo": "ICML.svg",
+    "role": "first"
+  },
+  {
+    "venue": "AAAI",
+    "title": "Source-Free Graph Foundation Model Adaptation via Pseudo-Source Reconstruction",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/download/39975/43936",
+    "authors": "Liang Yang, Hui Ning, <strong>Jiaming Zhuo</strong> <sup>†</sup>, Ziyi Ma, Chuan Wang, Wenning Wu, Zhen Wang",
+    "year": 2026,
+    "distinction": "Oral",
+    "logo": "AAAI.png",
+    "role": "corresponding"
+  },
+  {
+    "venue": "NeurIPS",
+    "title": "A Closer Look at Graph Transformers: Cross-Aggregation and Beyond",
+    "url": "https://openreview.net/pdf?id=7FhWZFoVem",
+    "authors": "<strong>Jiaming Zhuo</strong>, Ziyi Ma, Yintong Lu, Yuwei Liu, Kun Fu, Di Jin, Chuan Wang, Wu Wenning, Zhen Wang, Xiaochun Cao, Liang Yang<sup>*</sup>",
+    "year": 2025,
+    "distinction": "Spotlight",
+    "logo": "NeurIPS.svg",
+    "role": "first"
+  },
+  {
+    "venue": "ICLR",
+    "title": "DUALFormer: Dual Graph Transformer",
+    "url": "https://openreview.net/pdf?id=4v4RcAODj9",
+    "authors": "<strong>Jiaming Zhuo</strong>, Yuwei Liu, Yintong Lu, Ziyi Ma, Kun Fu, Chuan Wang, Yuanfang Guo, Zhen Wang, Xiaochun Cao, Liang Yang<sup>*</sup>",
+    "year": 2025,
+    "distinction": "",
+    "logo": "ICLR.svg",
+    "role": "first"
+  },
+  {
+    "venue": "ICML",
+    "title": "Do We Really Need Message Passing in Brain Network Modeling?",
+    "url": "https://openreview.net/pdf?id=KRosBwvhDx",
+    "authors": "Liang Yang, Yuwei Liu, <strong>Jiaming Zhuo</strong> <sup>†</sup>, Di Jin, Chuan Wang, Zhen Wang, Xiaochun Cao",
+    "year": 2025,
+    "distinction": "Spotlight",
+    "logo": "ICML.svg",
+    "role": "corresponding"
+  },
+  {
+    "venue": "IJCAI",
+    "title": "Universal Graph Self-Contrastive Learning",
+    "url": "https://www.ijcai.org/proceedings/2025/0393.pdf",
+    "authors": "Liang Yang, Yukun Cai, Hui Ning, <strong>Jiaming Zhuo</strong> <sup>†</sup>, Di Jin, Ziyi Ma, Yuanfang Guo, Chuan Wang, Zhen Wang",
+    "year": 2025,
+    "distinction": "",
+    "logo": "IJCAI.svg",
+    "role": "corresponding"
+  },
+  {
+    "venue": "AAAI",
+    "title": "Graph Contrastive Learning with Joint Spectral Augmentation of Attribute and Topology",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35506",
+    "authors": "Liang Yang, Zhenna Li, <strong>Jiaming Zhuo</strong> <sup>†</sup>, Jing Liu, Ziyi Ma, Chuan Wang, Zhen Wang, Xiaochun Cao",
+    "year": 2025,
+    "distinction": "Oral",
+    "logo": "AAAI.png",
+    "role": "corresponding"
+  },
+  {
+    "venue": "ICML",
+    "title": "Brain Networks Should Be Learned, Not Constructed",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26df/yang26df.pdf",
+    "authors": "Liang Yang, Shuai Zhai, Ziyi Ma, <strong>Jiaming Zhuo</strong>, Di Jin, Chuan Wang, Zhen Wang, Xiaochun Cao",
+    "year": 2025,
+    "distinction": "",
+    "logo": "ICML.svg",
+    "role": "contributor"
+  },
+  {
+    "venue": "ICML",
+    "title": "Disentangled Graph Spectral Domain Adaptation",
+    "url": "https://openreview.net/pdf?id=846O8wcn8K",
+    "authors": "Liang Yang, Xin Chen, <strong>Jiaming Zhuo</strong>, Di Jin, Chuan Wang, Xiaochun Cao, Zhen Wang, Yuanfang Guo",
+    "year": 2025,
+    "distinction": "",
+    "logo": "ICML.svg",
+    "role": "contributor"
+  },
+  {
+    "venue": "NeurIPS",
+    "title": "Unified Graph Augmentations for Generalized Contrastive Learning on Graphs",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/41efc12982eca6f8bb5e48dc3a84b843-Paper-Conference.pdf",
+    "authors": "<strong>Jiaming Zhuo</strong>, Yintong Lu, Hui Ning, Kun Fu, Bingxin Niu, Dongxiao He, Chuan Wang, Yuanfang Guo, Zhen Wang, Xiaochun Cao, Liang Yang<sup>*</sup>",
+    "year": 2024,
+    "distinction": "",
+    "logo": "NeurIPS.svg",
+    "role": "first"
+  },
+  {
+    "venue": "CVPR",
+    "title": "Improving Graph Contrastive Learning via Adaptive Positive Sampling",
+    "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10657133",
+    "authors": "<strong>Jiaming Zhuo</strong>, Feiyang Qin, Can Cui, Kun Fu, Bingxin Niu, Mengzhu Wang, Yuanfang Guo, Chuan Wang<sup>*</sup>, Zhen Wang, Xiaochun Cao, Liang Yang<sup>*</sup>",
+    "year": 2024,
+    "distinction": "",
+    "logo": "CVPR-mark.svg",
+    "role": "first"
+  },
+  {
+    "venue": "WWW",
+    "title": "Graph Contrastive Learning Reimagined: Exploring Universality",
+    "url": "https://dl.acm.org/doi/10.1145/3589334.3645480",
+    "authors": "<strong>Jiaming Zhuo</strong>, Can Cui, Kun Fu, Bingxin Niu, Dongxiao He, Chuan Wang<sup>*</sup>, Yuanfang Guo, Zhen Wang, Xiaochun Cao, Liang Yang<sup>*</sup>",
+    "year": 2024,
+    "distinction": "",
+    "logo": "WWW.png",
+    "role": "first"
+  },
+  {
+    "venue": "MM",
+    "title": "Propagation is All You Need: A New Framework for Representation Learning and Classifier Training on Graphs",
+    "url": "https://dl.acm.org/doi/10.1145/3581783.3612196",
+    "authors": "<strong>Jiaming Zhuo</strong>, Can Cui, Kun Fu, Bingxin Niu, Dongxiao He, Yuanfang Guo, Zhen Wang, Chuan Wang<sup>*</sup>, Xiaochun Cao, Liang Yang<sup>*</sup>",
+    "year": 2023,
+    "distinction": "Oral",
+    "logo": "ACM-MM.svg",
+    "role": "first"
+  }
+]

@@ -8,10 +8,11 @@
     <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
   </div>
 
-<!--  <div class="author__content">
+  <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
-    {% if author.bio %}<a href="https://drive.google.com/file/d/1wpphA5FtlnDpPgIVtIa52Eoxpe0FTwL6/view?usp=sharing"><p class="author__bio">{{ author.bio }}</p></a>{% endif %}
-  </div> -->
+    <p class="author__role">Ph.D. Candidate · Graph Machine Learning</p>
+    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+  </div>
 
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
