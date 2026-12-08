@@ -1,0 +1,35 @@
+/* Shared column for the introduction and every following section. */
+#main {
+  box-sizing: border-box;
+  width: calc(100% - 48px);
+  max-width: 1100px;
+  margin: 90px auto 0;
+  padding: 0;
+}
+#main > .sidebar { display: none; }
+#main > article.page {
+  box-sizing: border-box;
+  float: none;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 0 248px;
+}
+#main .page__inner-wrap,
+#main .page__content { width: 100%; margin: 0; }
+#main .about-hero { display: block; margin: 0; }
+#main .about-identity {
+  position: fixed;
+  top: 90px;
+  left: max(24px, calc((100vw - 1100px) / 2));
+  width: 200px;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+#main .about-identity img { width: 160px; height: 160px; object-fit: cover; }
+#main .about-summary > #about-me { margin-top: 0; }
+@media (max-width: 760px) {
+  #main { margin-top: 80px; }
+  #main > article.page { padding-left: 0; }
+  #main .about-identity { position: static; width: auto; max-height: none; margin-bottom: 28px; }
+}
