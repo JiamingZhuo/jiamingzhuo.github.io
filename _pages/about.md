@@ -2,27 +2,25 @@
 permalink: /
 title: ""
 excerpt: ""
-author_profile: true
+author_profile: false
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-<h1 id="about-me">About <span class="section-emoji" aria-hidden="true">👋</span></h1>
-
 <div class="about-hero">
   <div class="about-identity">
     <img src="/images/my_pic.png" alt="Jiaming Zhuo" />
     <strong>Jiaming Zhuo<br />禚佳明</strong>
-    <a href="https://www.qdu.edu.cn/">Qingdao University</a>
+    <span class="profile-university">Qingdao University</span>
     <div class="profile-links" aria-label="Contact links">
       <a aria-label="Email" title="Email" href="mailto:jiaming.zhuo@outlook.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 4h20v16H2zm2 2 8 6 8-6zm16 12V8l-8 6-8-6v10z"/></svg></a>
       <a aria-label="Google Scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=tXfte3UAAAAJ&amp;hl=zh-CN"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1 0 10l12 9 12-9z M5 15v4c4 5 10 5 14 0v-4l-7 5z"/></svg></a>
-      <a aria-label="GitHub" title="GitHub" href="https://github.com/JiamingZhuo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .6a11.4 11.4 0 0 0-3.6 22.2c.6.1.8-.2.8-.5v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17 4.8 18 5.1 18 5.1c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.1v3.2c0 .3.2.6.8.5A11.4 11.4 0 0 0 12 .6z"/></svg></a>
     </div>
     <a class="profile-location" href="https://www.google.com/maps/search/?api=1&amp;query=Qingdao%2C%20China">Qingdao, China</a>
   </div>
   <div class="about-summary">
+    <h1 id="about-me">About <span class="section-emoji" aria-hidden="true">👋</span></h1>
     <p>I am a lecturer in the College of Computer Science and Technology at Qingdao University, where I was selected for the university’s Qinglan Talent Program.</p>
     <p class="doctoral-background">I received my Ph.D. from the School of Artificial Intelligence at Hebei University of Technology, supervised by Prof. <a href="https://yangliang.github.io/">Liang Yang (杨亮)</a>. During my doctoral studies, I was a visiting Ph.D. student at the Institute of High Performance Computing (IHPC), A*STAR, Singapore, advised by Dr. <a href="https://hzfu.github.io/">Huazhu Fu (付华柱)</a>.</p>
     <p class="collaboration-note">I welcome research collaborations and seek <strong>self-motivated</strong> students with <strong>strong mathematical and English skills</strong>. Feel free to reach out.</p>
@@ -81,17 +79,11 @@ redirect_from:
 
 <h3 class="subsection-label">Conference Reviewing &amp; Program Committees</h3>
 
-- ICLR, 2025–2026.
-- NeurIPS, 2024–2025.
-- ICML, 2024–2025.
-- WWW, 2025–2026.
-- AAAI, 2026.
-- ACM MM, 2025.
+<p class="service-summary"><strong>ICLR</strong>, 2025–2026; <strong>NeurIPS</strong>, 2024–2026; <strong>ICML</strong>, 2024–2026; <strong>CVPR</strong>, 2025–2026; <strong>ECCV</strong>, 2025–2026; <strong>WWW</strong>, 2025–2026; <strong>AAAI</strong>, 2026; <strong>ACM MM</strong>, 2025.</p>
 
 <h3 class="subsection-label">Journal Reviewing</h3>
 
-- IEEE TNNLS.
-- IEEE TMM.
+<p class="service-summary"><strong>IEEE TNNLS</strong>; <strong>IEEE TMM</strong>.</p>
 
 <h1 id="visitors">Visitors <span class="section-emoji" aria-hidden="true">🌍</span></h1>
 

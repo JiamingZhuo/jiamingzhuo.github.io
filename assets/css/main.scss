@@ -306,3 +306,15 @@ h1:before, .anchor:before {
 
 .page__content h1 { font-size: 1.5rem; }
 .about-identity { gap: .55rem; }
+
+/* Desktop reading column and persistent profile. */
+#main { max-width: 1100px; margin-left: auto; margin-right: auto; }
+.page { box-sizing: border-box; padding-left: 248px; }
+.about-hero { display: block; margin-top: 0; }
+.about-identity { position: fixed; top: 90px; left: max(24px, calc((100vw - 1100px) / 2)); width: 200px; max-height: calc(100vh - 110px); overflow-y: auto; }
+.about-summary > #about-me { margin-top: 0; }
+.page__content { min-width: 0; overflow-wrap: break-word; }
+@media (max-width: 760px) {
+  .page { padding-left: 0; }
+  .about-identity { position: static; width: auto; max-height: none; margin-bottom: 28px; }
+}
