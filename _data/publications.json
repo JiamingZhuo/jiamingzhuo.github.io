@@ -1,5 +1,15 @@
 [
   {
+  "venue": "AAAI",
+  "title": "Where Should Vision Look in a Graph? Learning from Rendered Subgraphs",
+  "url": "",
+  "authors": "Liang Yang, Jingyi Wang, Ziyi Ma, Chuan Wang, Yuanfang Guo, <strong>Jiaming Zhuo</strong> <sup>†</sup>",
+  "year": 2027,
+  "distinction": "",
+  "logo": "AAAI.png",
+  "role": "corresponding"
+},
+  {
     "venue": "ICML",
     "title": "On the Spectral Unreachability of Brain Graph Learning",
     "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhuo26d/zhuo26d.pdf",

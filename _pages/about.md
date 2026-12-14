@@ -47,7 +47,7 @@ redirect_from:
 
 <h1 id="publications">Publications <span class="section-emoji" aria-hidden="true">📄</span></h1>
 <p class="publication-note"><sup>†</sup> Corresponding author</p>
-<div class="publication-stats"><span class="stat-first"><strong>8</strong> First-author papers</span><span class="stat-corresponding"><strong>4</strong> Corresponding-author papers</span><a class="stat-citations" href="https://scholar.google.com/citations?user=tXfte3UAAAAJ&amp;hl=en"><strong id="total_cit">—</strong> Google Scholar citations</a></div>
+<div class="publication-stats"><span class="stat-first"><strong>8</strong> First-author papers</span><span class="stat-corresponding"><strong>5</strong> Corresponding-author papers</span><a class="stat-citations" href="https://scholar.google.com/citations?user=tXfte3UAAAAJ&amp;hl=en"><strong id="total_cit">—</strong> Google Scholar citations</a></div>
 {% assign groups = site.data.publications | group_by: "year" %}
 {% for group in groups %}
 <h2 class="publication-year">{{ group.name }}</h2>
