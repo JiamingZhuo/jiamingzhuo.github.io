@@ -1,5 +1,15 @@
 [
   {
+  "venue": "ICLR",
+  "title": "Context-aware Synchronization for Spatial Multi-omics Representation Learning",
+  "url": "",
+  "authors": "Liang Yang, Jing Meng, <strong>Jiaming Zhuo</strong> <sup>†</sup>, Yunhe Wang, Ziyi Ma, Chuan Wang, Di Jin, Zhen Wang, Xiaochun Cao",
+  "year": 2027,
+  "distinction": "",
+  "logo": "ICLR.svg",
+  "role": "corresponding"
+  },
+  {
   "venue": "AAAI",
   "title": "Where Should Vision Look in a Graph? Learning from Rendered Subgraphs",
   "url": "",
@@ -150,3 +160,4 @@
     "role": "first"
   }
 ]
+
